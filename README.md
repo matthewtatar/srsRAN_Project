@@ -24,6 +24,10 @@ Features and roadmap - [Features](https://docs.srsran.com/projects/project/en/la
 Build Preparation
 -----------------
 
+## Tactical Research Use
+This fork is being utilized for research at the Naval Postgraduate School (NPS) into 5G network slicing and resiliency within tactical environments.
+Specifically, this environment evaluates the integration of srsRAN with an Open5GS core to analyze mission assurance in contested scenaos.
+
 ### Dependencies
 
 * Build tools:
